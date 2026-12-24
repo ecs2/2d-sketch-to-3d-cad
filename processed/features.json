@@ -1,0 +1,35 @@
+{
+    "image_width": 600,
+    "image_height": 500,
+    "features": [
+        {
+            "shape": "line",
+            "x": 98,
+            "y": 347,
+            "width": 355,
+            "height": 6,
+            "area": 1759.0
+        },
+        {
+            "shape": "circle",
+            "x": 347,
+            "y": 127,
+            "width": 147,
+            "height": 146,
+            "area": 16549.0,
+            "center": {
+                "x": 419.9961242675781,
+                "y": 199.99612426757812
+            },
+            "radius": 73.353759765625
+        },
+        {
+            "shape": "square",
+            "x": 97,
+            "y": 97,
+            "width": 207,
+            "height": 206,
+            "area": 42004.0
+        }
+    ]
+}
